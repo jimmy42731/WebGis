@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGIS | Sistem Informasi Geografis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="asset/style.css">
+  <script src="asset/script.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR
+  <header class="navbar">
+    <h2>WebGIS</h2>
+    <nav>
+      <a href="#about">Tentang</a>
+      <a href="#features">Fitur</a>
+      <a href="#data">Data</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header> -->
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text animate">
+      <h1>Peta Tematik Persebaran Masakan Padang di Kelurahan Tlogomas</h1>
+      <p>WebGIS ini menampilkan peta tematik persebaran masakan Padang di Kelurahan Tlogomas. Peta interaktif digunakan untuk memvisualisasikan lokasi dan pola persebaran yang cenderung mengikuti jalur jalan utama dan kawasan aktivitas masyarakat. WebGIS ini bertujuan sebagai media informasi dan pendukung analisis spasial di tingkat kelurahan.</p>
+      <a href="#about" class="btn">Jelajahi WebGIS</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container animate">
+        <h2>Tentang WebGIS</h2>
+        <hr><br>
+    <p>
+      Peta tematik merupakan salah satu bentuk visualisasi spasial yang digunakan untuk menampilkan informasi berdasarkan tema tertentu. Penelitian ini bertujuan untuk menyusun dan menyajikan peta tematik persebaran masakan Padang di Kelurahan Tlogomas. Data yang digunakan berupa lokasi rumah makan Padang yang diperoleh melalui observasi lapangan dan penelusuran sumber digital, dengan total sebanyak 12 lokasi. Proses pengolahan data dilakukan melalui tahapan pengumpulan data, penentuan koordinat geografis, dan visualisasi menggunakan Sistem Informasi Geografis berbasis web (WebGIS). Hasil dari penelitian ini berupa peta interaktif yang menampilkan persebaran rumah makan Padang di wilayah Kelurahan Tlogomas. Peta menunjukkan bahwa persebaran lokasi cenderung mengikuti jalur jalan utama dan kawasan dengan aktivitas masyarakat yang tinggi. WebGIS ini diharapkan dapat menjadi media informasi, edukasi, serta pendukung analisis spasial terkait persebaran kuliner di tingkat kelurahan.
+    </p>
+    </div>
+  </section>
+
+  <!-- PREVIEW WEBGIS -->
+<section class="section gray">
+  <div class="container animate">
+    <h2>Preview WebGIS</h2>
+    <p>Klik gambar di bawah untuk membuka WebGIS Persebaran Masakan Padang.</p>
+
+    <a href="webgis/index.html" target="_blank" class="webgis-preview">
+      <img src="asset/img/petaimg.png" alt="Preview WebGIS">
+    </a>
+  </div>
+</section>
+
+    <!-- PETA WEBGIS -->
+<section class="section">
+  <div class="container animate">
+    <h2>Peta Persebaran Masakan Padang</h2>
+    <p>Peta interaktif persebaran rumah makan Padang di Kelurahan Tlogomas.</p>
+
+    <div class="map-wrapper">
+      <iframe 
+        src="webgis/index.html"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FEATURES
+  <section id="features" class="section gray">
+    <h2>Fitur Utama</h2>
+    <div class="features">
+      <div class="card">
+        <h3>🗺️ Peta Interaktif</h3>
+        <p>Tampilkan peta dengan zoom, layer, dan popup informasi.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Data Spasial</h3>
+        <p>Mendukung data vektor dan raster (GeoJSON, SHP, dll).</p>
+      </div>
+      <div class="card">
+        <h3>🔍 Analisis Lokasi</h3>
+        <p>Membantu analisis wilayah berbasis data geografis.</p>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- DATA
+  <section id="data" class="section">
+    <h2>Contoh Data yang Ditampilkan</h2>
+    <ul class="data-list">
+      <li>✔️ Peta Administrasi Wilayah</li>
+      <li>✔️ Persebaran Penduduk</li>
+      <li>✔️ Fasilitas Umum</li>
+      <li>✔️ Data Lingkungan</li>
+    </ul>
+  </section>
+
+  <-- CTA -->
+
+<!-- PROFIL PENGGUNA -->
+<section class="profile-section" id="profile">
+  <div class="container animate">
+    <h2>Profil Pengembang</h2>
+    <p class="subtitle">
+      Informasi pengembang WebGIS Persebaran Masakan Padang
+    </p>
+
+    <div class="profile-card dark animate ">
+      <div class="logo-wrap">
+        <img src="asset/img/logo.png" alt="Logo Kampus">
+      </div>
+
+      <div class="profile-info">
+        <h3>Jimmy Eirene Selan</h3>
+        <p>Program Studi: Teknik Informatika</p>
+        <p>Institusi:  ITB Asia Malang "Institut Teknologi dsn Bisnis Asia Malang"</p>
+
+        <div class="profile-links">
+          <a href="webgis/index.html" target="_blank">🌐 WebGIS</a>
+          <a href="mailto:email@domain.com">📧 Email</a>
+          <a href="#" target="_blank">💻 GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>© 2026 WebGIS | Dibuat untuk Uas Sistem Informasi Geografis</p>
+  </footer>
+
+</body>
+</html>

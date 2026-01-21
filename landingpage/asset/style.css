@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  max-width: 1200px;   /* lebar maksimal konten */
+  margin: 0 auto;      /* tengah */
+  padding: 0 24px;     /* jarak kiri-kanan */
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0f172a;
+  color: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(15,23,42,0.7), rgba(15,23,42,0.7)),
+              url("https://arenawisata.co.id/wp-content/uploads/2024/08/Masakan-Padang-II-Masakan-Padang.jpeg") center/cover;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-text {
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #38bdf8;
+  color: #000;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.section.gray {
+  background: #f1f5f9;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  width: 280px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* DATA */
+.data-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.data-list li {
+  margin: 10px 0;
+}
+
+/* PROFILE SECTION (GRAY) */
+.profile-section {
+  background: #f1f5f9;   /* sama seperti section gray */
+  color: #0f172a;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.profile-section .subtitle {
+  margin-top: 10px;
+  color: #475569;
+}
+
+/* CARD */
+.profile-card {
+  margin: 50px auto 0;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  flex-wrap: wrap;
+}
+
+/* LOGO */
+.logo-wrap {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.logo-wrap img {
+  width: 160px;
+  height: auto;
+}
+
+/* INFO */
+.profile-info {
+  text-align: left;
+  max-width: 420px;
+}
+
+.profile-info h3 {
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+}
+
+/* LINKS */
+.profile-links {
+  margin-top: 18px;
+}
+
+.profile-links a {
+  display: inline-block;
+  margin-right: 15px;
+  text-decoration: none;
+  color: #0ea5e9;
+  font-weight: bold;
+}
+
+
+
+
+/* FOOTER */
+footer {
+  background: #020617;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* gambar peta */
+.webgis-preview {
+  display: inline-block;
+  margin-top: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.webgis-preview img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.webgis-preview:hover {
+  transform: scale(1.03);
+}
+
+/* Peta */
+.map-wrapper {
+  margin-top: 30px;
+  width: 100%;
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+
+/* SCROLL ANIMATION */
+.animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+    
